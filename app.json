@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Castle PSL Zimbabwe",
+    "slug": "castle-psl-zimbabwe",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f5f3ee"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "zw.co.castlepsl.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#e31b23"
+      },
+      "package": "zw.co.castlepsl.app"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
